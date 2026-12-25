@@ -1,0 +1,13 @@
+{
+  "name": "backtest-sop-market",
+  "owner": {
+    "name": "backtest-sop"
+  },
+  "plugins": [
+    {
+      "name": "backtest-sop",
+      "source": "./plugins/backtest-sop",
+      "description": "交易策略的回測、檢查、改良與重新設計 SOP"
+    }
+  ]
+}
